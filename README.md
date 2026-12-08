@@ -14,7 +14,7 @@ Each agent under `agents/` is isolated:
 - `agents/<id>/reviews/` — spaced review state (private, gitignored, local only).
 - `agents/<id>/AGENTS.md` — how an agent session should behave.
 
-The backend in `backend/` is the single source of truth for retrieval, ingestion, lint, and review scheduling. Agents do not read each other's vaults, and the root coordinator never reads a vault as knowledge.
+The backend in `backend/` is the single source of truth for retrieval, ingestion, lint, and review scheduling. Agents do not read each other's vaults. No coordinator in MVP, open agents/<id>/ directly as workspace and follow its AGENTS.md
 
 ## How to run the backend
 
@@ -89,7 +89,7 @@ State lives in `agents/<id>/reviews/state.json` with `confidence`, `last_reviewe
 
 ```
 chicools-lab/
-  README.md  AGENTS.md  CHANGELOG.md  .gitignore
+  README.md  CHANGELOG.md  .gitignore
   backend/          # HTTP server on 127.0.0.1:8088, JEV retrieval, review engine
   agents/
     software-engineering/

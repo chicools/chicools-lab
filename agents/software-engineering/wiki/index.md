@@ -14,17 +14,12 @@ Root node of the software-engineering vault. Every other file in `wiki/` is a no
 
 ## Domains
 
-- [[security|security]]
-- [[backend|backend]]
-- [[web|web]]
-- [[architecture|architecture]]
+- security
+- backend
+- web
+- architecture
 
 ## Notes
 
 - [[rate-limiting|Rate Limiting]] — Pattern for protecting services from overload and abuse.
 - [[api-gateway|API Gateway]] — Entry point that routes, authenticates, and rate-limits traffic.
-
-## Links
-
-- [[rate-limiting|Rate Limiting]]
-- [[api-gateway|API Gateway]]

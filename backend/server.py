@@ -114,6 +114,8 @@ def ingest(vault: Vault, raw_filename: str) -> dict:
 
     The incoming (dummy) filename is ignored for naming: the output note
     name is the topic slug from the content.
+
+    TODO Future: ingest currently only moves file + ledger, does NOT create wiki note. See GitHub Issue [Future] Ingest creates note.
     """
     agent_dir = vault.agent_dir
     raw_dir = agent_dir / "raw"

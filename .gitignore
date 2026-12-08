@@ -12,3 +12,6 @@ __pycache__/
 
 # Obsidian vault local state
 .obsidian/
+
+# macOS
+.DS_Store

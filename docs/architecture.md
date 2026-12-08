@@ -4,7 +4,7 @@
 
 ```
 chicools-lab/
-  README.md  AGENTS.md  CHANGELOG.md  .gitignore
+  README.md  CHANGELOG.md  .gitignore
   backend/    server.py  jev.py  graph.py  review.py  config.yml  tests/
   agents/
     software-engineering/   AGENTS.md  ontology.md  wiki/  raw/  reviews/
@@ -22,7 +22,7 @@ chicools-lab/
 
 ## Backend
 
-Single HTTP server on `127.0.0.1:8088`, never `0.0.0.0` (`backend/server.py`). The backend is the source of truth; agents and the root coordinator never read a vault as knowledge.
+Single HTTP server on `127.0.0.1:8088`, never `0.0.0.0` (`backend/server.py`). The backend is the source of truth; agents never read a vault as knowledge.
 
 | Endpoint | Method | Purpose |
 |---|---|---|
@@ -57,5 +57,4 @@ Problem-first, name-blind, learning by doing: the learner gets a problem, not th
 
 ## Agents
 
-- Root `AGENTS.md` is the coordinator: it routes, never reads `agents/*/wiki/` as knowledge, and treats the backend as the source of truth.
-- Per-agent `AGENTS.md` states `repo_id`, backend URL, ontology location, calls `GET /raw/status` once at session start, and forbids reading other agents' folders.
+Per-agent only in MVP, no coordinator. Open `agents/<id>/` directly as the workspace. Per-agent `AGENTS.md` states `repo_id`, backend URL, ontology location, calls `GET /raw/status` once at session start, and forbids reading other agents' folders. A future coordinator, if built, would be a separate agent in `agents/coordinator/` with no wiki — see Decision 7 in [decisions.md](decisions.md).

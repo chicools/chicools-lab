@@ -1,5 +1,7 @@
 """JEV retrieval.
 
+TODO Future: This is local scorer stub, not real Jev API. See GitHub Issue [Future] Real Jev API integration.
+
 Round 1 offers the domains from wiki/index.md as options. A beam search
 then walks adjacent nodes (links) hop by hop. Constants are fixed by spec:
 
