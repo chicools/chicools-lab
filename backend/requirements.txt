@@ -1,0 +1,2 @@
+# chicools-lab backend uses only the Python standard library.
+# JEV_API_KEY is read from the environment or backend/.env (see .env.example).

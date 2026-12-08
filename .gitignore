@@ -1,0 +1,17 @@
+# secrets — never commit
+.env
+backend/.env
+
+# private, local only (wiki/ is committed)
+agents/*/raw/
+agents/*/reviews/
+
+# python
+__pycache__/
+.venv/
+
+# Obsidian vault local state
+.obsidian/
+
+# macOS
+.DS_Store
